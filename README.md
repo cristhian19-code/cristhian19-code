@@ -44,14 +44,6 @@ Son proyectos propios, en desarrollo y con código privado.
 | **Punto de venta** con facturación electrónica para SUNAT | Laravel, Inertia, Vue |
 | **Tienda en línea** con catálogo, pagos y panel de administración | Nuxt, Drizzle, PostgreSQL |
 
-## Para probar
-
-| Demo | Qué es | Código |
-|---|---|---|
-| [TechBoost](https://tech-boost.vercel.app) | Landing de tecnología con React y Tailwind CSS | Privado |
-| [Windbnb](https://windbnb-azure.vercel.app) | Buscador de alojamientos con Vue | [Ver](https://github.com/cristhian19-code/windbnb) |
-| [Foxbel Music](https://foxbel-music-green.vercel.app) | Interfaz de un reproductor de música con Vue | [Ver](https://github.com/cristhian19-code/FoxbelMusic) |
-
 ## Tecnologías
 
 | | |
